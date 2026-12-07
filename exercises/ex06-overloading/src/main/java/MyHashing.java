@@ -59,7 +59,7 @@ public class MyHashing {
    */
   public int hash(char value) {
     int OldSeed = seed;
-    this.seed = (int) value;
+    this.seed = value;
     return (OldSeed + seed) % MODULO;
   }
 
